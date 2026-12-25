@@ -1,0 +1,21 @@
+description,category,predicted,confidence
+[debit] Spec's #9560,Shopping,Groceries,0.8223080840299526
+[debit] WALGREENS #5389 BOSTON,Shopping,Healthcare,0.8130042024824123
+[debit] cvs #6360 san francisco,Shopping,Healthcare,0.7598694374594197
+[debit] payment to: walgreens,Shopping,Healthcare,0.7227740243076632
+[debit] WALGREENS #0361 SAN FRANCISCO,Shopping,Healthcare,0.7120056958490354
+[debit] preapproved payment bill user payment: adidas.com,Shopping,Subscription,0.5282405176438714
+[debit] PAYPAL INST XFER H&M WEB ID: PAYPALSI70,Shopping,Transfer,0.5263584090485944
+[debit] PAYMENT TO: SPEC'S,Shopping,Transfer,0.47451779409023004
+[debit] PAYPAL INST XFER FRONTIER AIRLINESWEB ID: PAYPALSI30,Travel,Subscription,0.4662941245456419
+[credit] PAYPAL INST XFER ADIDAS.COM WEB ID: PAYPALSI80,Shopping,Subscription,0.4297094622588758
+[debit] Preapproved Payment Bill User Payment: Zara,Shopping,Subscription,0.40400952077216057
+[debit] PAYPAL INST XFER FRONTIER AIRLINESWEB ID: PAYPALSI49,Travel,Subscription,0.36186854903832744
+[debit] PREAPPROVED PAYMENT BILL USER PAYMENT: BOMBAS,Shopping,Subscription,0.3556675754893861
+[debit] PAYPAL INST XFER PETCO WEB ID: PAYPALSI37,Shopping,Subscription,0.33809458327076886
+[credit] PAYPAL INST XFER UNIQLO WEB ID: PAYPALSI00,Shopping,Subscription,0.30703584175638204
+[debit] H-E-B 4201 MIAMI,Groceries,Shopping,0.28557847683413357
+[debit] SAVERS #8883 COLUMBUS,Shopping,Restaurants,0.2534642482705898
+[debit] H-E-B #5159,Groceries,Shopping,0.22353628092643546
+[debit] binny's 4276 broadway ln oakland 94601 ca usa,Shopping,Groceries,0.16594974802422796
+[debit] H-E-B 3286 MARKET DR DALLAS75201 TX USA,Groceries,Utilities,0.15370572382808062

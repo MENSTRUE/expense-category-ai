@@ -1,0 +1,8 @@
+{
+  "selection_metric": "macro_f1",
+  "tie_breaker": "balanced_acc",
+  "champion_model": "tfidf_sgd_log",
+  "val_macro_f1": 0.9931965984114061,
+  "val_balanced_acc": 0.9943167374000671,
+  "val_accuracy": 0.9915904031659659
+}

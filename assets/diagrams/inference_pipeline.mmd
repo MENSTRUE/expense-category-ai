@@ -1,0 +1,4 @@
+flowchart LR
+  A[Transaction Description / CSV] --> B[clean_description + TF-IDF]
+  B --> C[ONNX Runtime CPU: expense_category_ai.onnx]
+  C --> D[Expense Category + Confidence + Batch CSV Export]

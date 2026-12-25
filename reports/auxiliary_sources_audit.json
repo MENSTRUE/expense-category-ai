@@ -1,0 +1,37 @@
+{
+  "data_dir": "/kaggle/input/datasets/loliwibu/day-71-dataset/day71_expensecategory_ai",
+  "files": [
+    {
+      "file": "0000.parquet",
+      "size_bytes": 71029894,
+      "rows": 4501043,
+      "columns": [
+        "transaction_description",
+        "category",
+        "country",
+        "currency"
+      ]
+    },
+    {
+      "file": "uci_retail_item_descriptions.csv",
+      "size_bytes": 2271549,
+      "rows": 40000,
+      "columns": [
+        "StockCode",
+        "Description",
+        "Quantity",
+        "UnitPrice",
+        "Country"
+      ]
+    },
+    {
+      "file": "us_bank_transactions_v2.csv",
+      "size_bytes": 2397397,
+      "rows": 50000,
+      "columns": [
+        "description",
+        "category"
+      ]
+    }
+  ]
+}

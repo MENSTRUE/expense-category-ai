@@ -1,0 +1,23 @@
+{
+  "project": "Day 71 - ExpenseCategory AI",
+  "task": "bank_expense_transaction_categorization",
+  "seed": 42,
+  "smoke_test": false,
+  "device": "cuda",
+  "python_version": "3.13.16",
+  "torch_version": "2.11.0+cu130",
+  "data_dir": "/kaggle/input/datasets/loliwibu/day-71-dataset/day71_expensecategory_ai",
+  "upstream_sources": {
+    "us_bank_transactions_v2": "https://huggingface.co/datasets/DoDataThings/us-bank-transaction-categories-v2",
+    "uci_online_retail": "https://archive.ics.uci.edu/dataset/352/online+retail"
+  },
+  "tfidf_max_features": 25000,
+  "tfidf_ngram_range": [
+    1,
+    2
+  ],
+  "svd_components": 192,
+  "mlp_epochs": 18,
+  "mlp_batch_size": 128,
+  "mlp_lr": 0.0015
+}

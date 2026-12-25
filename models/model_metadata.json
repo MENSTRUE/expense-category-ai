@@ -1,0 +1,39 @@
+{
+  "project": "Day 71 - ExpenseCategory AI",
+  "champion_model": "tfidf_sgd_log",
+  "classes": [
+    "Education",
+    "Entertainment",
+    "Fees",
+    "Groceries",
+    "Healthcare",
+    "Income",
+    "Insurance",
+    "Mortgage",
+    "Personal Care",
+    "Rent",
+    "Restaurants",
+    "Shopping",
+    "Subscription",
+    "Transfer",
+    "Transportation",
+    "Travel",
+    "Utilities"
+  ],
+  "tfidf_dim": 8618,
+  "svd_dim": 192,
+  "onnx_validation": {
+    "onnx_file": "expense_category_ai.onnx",
+    "ir_version": 10,
+    "opset": 17,
+    "input_name": "tfidf_features",
+    "max_abs_diff": 1.7881393432617188e-07,
+    "passed": true,
+    "median_ms_cpu": 0.089
+  },
+  "test_metrics": {
+    "macro_f1": 0.9962607905143616,
+    "balanced_acc": 0.9967454493687647,
+    "accuracy": 0.9950531783329211
+  }
+}

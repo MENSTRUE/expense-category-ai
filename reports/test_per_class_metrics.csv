@@ -1,0 +1,18 @@
+category,precision,recall,f1,support
+Education,1.0,1.0,1.0,192
+Entertainment,1.0,1.0,1.0,230
+Fees,1.0,1.0,1.0,139
+Groceries,0.994253,0.991404,0.992826,349
+Healthcare,0.984127,1.0,0.992,248
+Income,1.0,1.0,1.0,129
+Insurance,1.0,1.0,1.0,188
+Mortgage,1.0,1.0,1.0,106
+Personal Care,1.0,1.0,1.0,239
+Rent,1.0,1.0,1.0,105
+Restaurants,0.997333,1.0,0.998665,374
+Shopping,0.994709,0.961637,0.977893,391
+Subscription,0.969697,1.0,0.984615,256
+Transfer,0.992593,1.0,0.996283,268
+Transportation,1.0,1.0,1.0,287
+Travel,1.0,0.991632,0.995798,239
+Utilities,0.996711,1.0,0.998353,303

@@ -1,0 +1,4 @@
+split,total,Education,Entertainment,Fees,Groceries,Healthcare,Income,Insurance,Mortgage,Personal Care,Rent,Restaurants,Shopping,Subscription,Transfer,Transportation,Travel,Utilities
+train,18867,896,1074,647,1632,1155,599,877,496,1115,488,1743,1825,1196,1251,1343,1117,1413
+val,4043,192,231,138,350,247,128,188,107,239,104,373,392,256,268,288,240,302
+test,4043,192,230,139,349,248,129,188,106,239,105,374,391,256,268,287,239,303
